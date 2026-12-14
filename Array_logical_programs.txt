@@ -1,0 +1,234 @@
+1)Print Only even numbers form an array.
+package Array_tasks_14_dec;
+
+public class even_num_by_array {
+ public static void main(String[] args) {
+	int a[]= {11,88,90};
+	int size=a.length;
+	for(int i =0; i< size;i++) {
+		
+	if(a[i] %2  ==0)
+	System.out.println(a[i]);
+	}
+}
+}
+
+--------------------------------------------------------------------
+2) print first even numbers then odd numbers form an array .
+package Array_tasks_14_dec;
+
+public class print_first_even_then_odd {
+public static void main(String[] args) {
+	int a[]= {22,34,57,66,79};
+	
+	int size=a.length;
+	for(int i =0;i<size;i++) {
+		if(a[i]%2==0)
+			System.out.println(a[i]);
+		
+		
+		
+	}
+	for(int i=0;i<size;i++) {
+		if(a[i] %2 !=0)
+			System.out.println(a[i]);
+		
+	}
+}
+}
+
+--------------------------------------------------------------------
+3)Print sum of array elemnets.
+package Array_tasks_14_dec;
+
+public class sum_of_array_elements {
+public static void main(String[] args) {
+	int a[]= {12,45,30};
+	int sum =0;
+	int size=a.length;
+	for (int i =0;i<size;i++) {
+		sum = sum+a[i];
+		
+	}
+	System.out.println("sum is: " + sum);
+}
+}
+
+--------------------------------------------------------------------
+4)Print Largets number of array elements.
+package Array_tasks_14_dec;
+
+public class largets_bum_of_array {
+public static void main(String[] args) {
+	int a[]= {134,678,8789,90};
+	int max=a[0];
+	for(int i =0;i<a.length;i++) {
+		if(a[i]>max)
+			max=a[i];
+	}
+
+}
+}
+
+--------------------------------------------------------------------
+5) Print Smallest number of array elements.
+package Array_tasks_14_dec;
+
+public class smallest_number_in_array {
+public static void main(String[] args) {
+	int a[]= {123,657,89,7543,78};
+	int min =a[0];
+	int size=a.length;
+	for (int i =0;i<size;i++) {
+		if(a[i]<min)
+			min = a[i];
+		
+	}
+	System.out.println("largest number is:"+ min);
+}
+}
+
+--------------------------------------------------------------------
+6)Print the sum of Smallest and largest number of array elements.
+package Array_tasks_14_dec;
+
+public class sum_smallest_largets_number_of_an_array {
+public static void main(String[] args) {
+  int	a[]= {11,56,789,67,3904};
+  int min=a[0];
+  int max=a[0];
+
+  for(int i =0;i<a.length;i++) {
+			  
+    if(a[i] > max) {
+          max = a[i];
+      }
+
+      if(a[i] < min) {
+          min = a[i];
+      }
+		  
+	  
+     }
+  
+  }
+  int sum = min + max;
+//System.out.println("Smallest number is: " + min);
+//System.out.println("Largest number is: " + max);
+System.out.println("Sum of smallest and largest number is: " + sum);
+ }
+}
+
+--------------------------------------------------------------------
+7) Print the array elements whose divisible by 3 and 5.
+package Array_tasks_14_dec;
+
+public class print_num_whose_divisble_by_3_and_5 {
+public static void main(String[] args) {
+	int a[]= {15,20,45,50,60,75,22};
+	for(int i =0;i<a.length;i++) {
+		if(a[i]%3 ==0 && a[i]%5 ==0)
+		System.out.println(a[i]);
+	}
+}
+}
+
+--------------------------------------------------------------------
+8) Print only prime numbers from an array.
+package Array_tasks_14_dec;
+
+public class prime_numbers_of_an_array {
+public static void main(String[] args) {
+	int a[]= {2,45,67,89,3,5,16};
+     int size =a.length;
+    
+	for(int i =0;i<size;i++) {
+		 int count=0;
+		for(int j =1 ;j<=a[i];j++) {
+			if(a[i]%j==0) {
+				count++;
+			}
+			
+		}
+		if(count==2) {
+			
+			System.out.println(a[i]);
+			
+		}
+		
+	}
+	
+}
+}
+
+--------------------------------------------------------------------
+9) accept an elements of array and print its reverse order.
+package Array_tasks_14_dec;
+
+public class reverse_number_print_fromarray {
+public static void main(String[] args) {
+	int a[]= {12,465,56,78,97};
+	int size=a.length;
+	
+	for(int i =size-1;i>=0;i--) {
+		System.out.println(a[i]);
+	}
+		
+}
+}
+
+--------------------------------------------------------------------
+10) print only palindrome numbers from an array.
+package Array_tasks_14_dec;
+
+public class only_palindrome_form_array {
+public static void main(String[] args) {
+	int a[]= {234,121,455,373,67};
+
+
+	for(int i =0 ;i<a.length;i++) {
+		int original = a[i];
+		int sum=0;
+		while(original>0) {
+        int digit = original % 10;
+        sum = sum * 10 + digit;
+        original = original / 10;
+		}
+ 	   if(a[i] == sum) {
+           System.out.println(a[i]);
+       }
+	}
+
+}
+}
+
+--------------------------------------------------------------------
+11)  print only Neon  numbers from anarray.
+package Array_tasks_14_dec;
+
+public class Neon_num_from_array {
+
+    public static void main(String[] args) {
+
+        int a[] = {11, 4556, 78, 90, 9, 1};
+
+        for(int i = 0; i < a.length; i++) {
+
+            int original = a[i];
+            int square = original * original;
+            int sum = 0;
+
+            while(square > 0) {
+                 int digit = square % 10;
+                 sum = sum + digit;
+                  square = square / 10;
+            }
+
+            if(sum == original) {
+              System.out.println(a[i]);
+            }
+        }
+    }
+}
+--------------------------------------------------------------------
+
